@@ -1,6 +1,6 @@
 # Assignment: Data Science Scenarios
 
-In this first assignment, we ask you to think about some real-life process or problem in different problem domains, and how you can improve it using the Data Science process. Think about the following:
+In this first assignment, we ask you to think about some real-life process or problem in different problem domains, and how you can improve it using the Data Science process. Think about the following: 
 
 1. Which data can you collect?
 1. How would you collect it?
